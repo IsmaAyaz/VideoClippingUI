@@ -1,0 +1,194 @@
+.sidebar {
+  width: var(--sidebar-width);
+  min-width: var(--sidebar-width);
+  /* background: #24355e; */
+  background: #04297a;
+  border-right: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+  box-shadow: 2px 0 12px rgba(0, 248, 12, 0.06);
+}
+
+/* ── Logo ── */
+.sidebar-logo {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 24px 24px 22px  ;
+  border-bottom: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+}
+
+.logo-icon {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, var(--accent-blue) 0%, var(--accent-indigo) 100%);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.30);
+}
+
+.logo-plus {
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.logo-name {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 800;
+  color: #ffff;
+  letter-spacing: 2px;
+  line-height: 1;
+}
+
+.logo-sub {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-faint);
+  letter-spacing: -0.001em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+/* ── Section label ── */
+.sidebar-section-label {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  color: #ffffff;
+  letter-spacing: 0.1em;
+  padding: 20px 18px 8px;
+  flex-shrink: 0;
+  text-transform: uppercase;
+}
+
+/* ── Nav ── */
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 0 10px;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.sidebar-nav-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 10px;
+  border-radius: var(--radius-md);
+  color: rgb(253, 254, 255);
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 500;
+  transition: background 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+  text-align: left;
+  letter-spacing: -0.01em;
+}
+
+.sidebar-nav-item:hover {
+  background: var(--bg-hover);
+  color: var(--accent-blue);
+}
+
+.sidebar-nav-item.active {
+  background: var(--accent-pale);
+  color: var(--accent-blue);
+  box-shadow: inset 3px 0 0 var(--accent-blue);
+  padding-left: 8px;
+  font-weight: 600;
+}
+
+.nav-item-inner {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.nav-icon {
+  display: flex;
+  align-items: center;
+  opacity: 0.45;
+  flex-shrink: 0;
+  transition: opacity 0.15s ease;
+}
+
+.sidebar-nav-item.active .nav-icon { opacity: 1; color: var(--accent-blue); }
+.sidebar-nav-item:hover .nav-icon  { opacity: 0.85; }
+
+.nav-label { line-height: 1; }
+
+.nav-tag {
+  font-family: var(--font-mono);
+  font-size: 7.5px;
+  background: var(--accent-blue);
+  color: #ffffff;
+  padding: 3px 7px;
+  border-radius: var(--radius-sm);
+  font-weight: 500;
+  letter-spacing: 0.07em;
+}
+
+/* ── Footer ── */
+.sidebar-footer {
+  padding: 14px 18px;
+  border-top: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+  background: var(--bg-secondary);
+}
+
+.plan-badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.plan-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #10b981;
+  flex-shrink: 0;
+  box-shadow: 0 0 8px rgba(16, 185, 129, 0.6);
+  animation: pulse 2.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 4px rgba(16, 185, 129, 0.5); }
+  50%       { box-shadow: 0 0 12px rgba(16, 185, 129, 0.8), 0 0 20px rgba(16, 185, 129, 0.3); }
+}
+
+.plan-info { display: flex; flex-direction: column; gap: 2px; }
+
+.plan-name {
+  font-family: var(--font-body);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1;
+}
+
+.plan-label {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: var(--text-faint);
+  line-height: 1;
+  letter-spacing: 0.05em;
+}
